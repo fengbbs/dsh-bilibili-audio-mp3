@@ -1,0 +1,47 @@
+{
+  "name": "dsh-bilibili-audio-mp3",
+  "version": "1.0.0",
+  "description": "Extract the audio track or background music from public Bilibili videos and export it as an MP3 or M4A file / 从B站公开视频提取背景音乐或音频并导出为MP3或M4A",
+  "author": "fengbbs",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "icon": "./icon.png",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fengbbs/dsh-bilibili-audio-mp3.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fengbbs/dsh-bilibili-audio-mp3/issues"
+  },
+  "homepage": "https://github.com/fengbbs/dsh-bilibili-audio-mp3#readme",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "bilibili",
+    "audio",
+    "mp3",
+    "background-music"
+  ],
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "scripts/export_audio.mjs",
+    "icon.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.0"
+  },
+  "scripts": {
+    "test": "node --check index.js && node --check scripts/export_audio.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
